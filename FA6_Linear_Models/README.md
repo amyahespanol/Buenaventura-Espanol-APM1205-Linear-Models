@@ -1,6 +1,6 @@
 # Formative Assessment 6: Analysis of Covariance (ANCOVA) and Orthogonal Linear Contrasts
 
-**Author:** Bonn Andrei M. Buenaventura
+**Author:** Bonn Andrei M. Buenaventura & Amyah Espanol
 
 ## Assessment Overview
 This repository contains the complete, reproducible statistical analysis for **Formative Assessment 6: Analysis of Covariance and Linear Contrasts**, implemented in Python using a Jupyter Notebook (`.ipynb`) alongside its rendered HTML report (`.html`).
@@ -26,25 +26,4 @@ Investigate whether mean sepal width differs significantly among the three Iris 
   - **$C_2$ (Versicolor vs. Virginica):** Not statistically significant for adjusted mean sepal width ($-0.0609$ cm, $t(144) = -0.8542$, $p = 0.3944$) or regression slope ($+0.0878$ cm/cm, $t(144) = 0.9047$, $p = 0.3671$).
   - Sensitivity checks at the shared covariate overlap midpoint (`Sepal_Length` $= 5.4$ cm) confirm identical conclusions ($C_1 = +1.0940$ cm, $p = 1.88 \times 10^{-29}$; $C_2 = -0.0999$ cm, $p = 0.3167$).
 
-## Repository Contents
-| File | Description |
-| :--- | :--- |
-| `FA6_ANCOVA_Contrasts.ipynb` | Complete, pre-executed Jupyter Notebook containing all Python source code, statistical outputs, tables, plots, and interpretations. |
-| `FA6_ANCOVA_Contrasts.html` | Self-contained rendered HTML report ready for browser viewing or PDF printing. |
-| `README.md` | Assessment overview, dataset summary, key findings, and reproduction instructions. |
-| `requirements.txt` | Exact Python package dependencies for reproducible execution. |
 
-## Instructions for Reproducing the Results
-1. Clone this repository:
-   ```bash
-   git clone <your-repository-url>
-   cd <your-repository-folder>
-   ```
-2. Install the required Python libraries:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Launch Jupyter Notebook or VS Code and run all cells in `FA6_ANCOVA_Contrasts.ipynb`, or re-render the HTML report from the command line:
-   ```bash
-   jupyter nbconvert --to html --execute FA6_ANCOVA_Contrasts.ipynb
-   ```
