@@ -1,4 +1,4 @@
-# Formative Assessment 6: Analysis of Covariance (ANCOVA) and Orthogonal Linear Contrasts
+# Formative Assessment 6: Analysis of Covariance (ANCOVA) and Linear Contrasts
 
 **Author:** Bonn Andrei M. Buenaventura & Amyah Espanol
 
